@@ -39,3 +39,9 @@ Educational proof of concept; external review, item calibration and outcome pilo
 
 ## Legacy guide and bank rebuild
 The frozen legacy item source is `tmp/pdfs/landscape/items.json`. Run `python landscape.py` to regenerate the five original landscape PDFs into `output/pdf/`. `make_items.py` and its scenario/diagnostic inputs are included for editing legacy question families; regenerating them may change assessment versions. Do not overwrite a frozen form with edited questions without updating its version and reviewing the new keys.
+
+## Complete all-in-one offline application
+
+Run `python build_complete_app.py` from this directory after generating the canonical data JSON with `python mastery_data.py`. It builds `output/cisa-mastery/Renshi-CISA-Complete-Learning.html` using `complete_app.html`, `complete_learning.js`, the frozen study content and all nine PDF files in the adjacent repository folders (or rebuilt local output PDFs). The builder faithfully embeds the original PDFs; 12 diagram images use the vector guide pages as the source. Run `node test_complete.js` to check the learning and exam logic, content mapping, progress migration and exact embedded PDF SHA-256. See [complete application](../app/README.md).
+
+The full generated HTML is delivered separately (not checked into Git); the source builds it locally. The HTML can be distributed independently. It embeds answer-bearing material, so it is for self-administered preparation, not secure assessments. The test script uses a simulated DOM and storage, not a real browser.

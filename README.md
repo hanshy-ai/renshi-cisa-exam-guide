@@ -28,7 +28,15 @@ This repository contains the complete December 2026 Renshi CISA study pack. Star
 | Topic recall cards | 60 |
 | New technical foundations / auditor-mindset lessons | 9 / 5 |
 
-## Start here
+## Start here — complete offline application
+
+**Renshi-CISA-Complete-Learning.html** (approximately 19 MB) is delivered as a separate single-file download. Rebuild the exact complete edition from this repository using the [application instructions](app/README.md); the large generated HTML is not checked into Git. Save the resulting file on your computer and open it in a modern browser. No install, server, internet connection, account or external libraries are required for the application itself.
+
+The complete edition includes 79 searchable course modules (27 core concept lessons, 26 core scenario discussions, 12 original diagram reviews, 9 extension lessons and 5 auditor-mindset lessons), all 64 glossary terms, 60 topic mappings, 43 task outcomes, 12 revision rules, a study plan, the entire 1,136-item question library, exams and feedback, 60 recall cards, 10 practical labs, and all nine original landscape PDF documents embedded offline. Track lesson completion and notes, select topic-specific practice, review exam performance by domain and topic, and download CSV result reports. Opening reserved assessment PDFs marks the relevant forms exposed; complete simulated exams first. Read [application instructions](app/README.md).
+
+The file is an independent, self-administered learning app; embedded answers are not a secure/proctored assessment environment. The 18 automated simulated workflow and integrity tests passed; real-browser and device compatibility remain unverified.
+
+## Individual PDF study materials
 
 The files below are the complete learner pack. Download each PDF and open it in a PDF reader (some have internal navigation and radio-button response fields). GitHub's preview may not support fillable controls. Do not open solutions to assessments until you complete the matching test.
 
@@ -38,7 +46,7 @@ The files below are the complete learner pack. Download each PDF and open it in 
 | 2 | [Readiness Workbook — 33 pages](practice/Renshi-CISA-Readiness-Workbook.pdf) | Take the 30-item baseline without notes; record domain gaps and study progress. |
 | 3 | [Mastery and Audit Labs — 83 pages](study-guide/Renshi-CISA-Mastery-and-Audit-Labs.pdf) | Extend technical understanding, learn audit decision patterns, complete 60 new topic mastery questions, work through 10 audit cases and practise 60 recall cards. Separate answer explanations and lab rubrics are included. |
 | 4 | [Practice Bank — 279 pages](practice/Renshi-CISA-Practice-Bank.pdf) | Work through 240 study drills and 300 domain checkpoints; review the correct and incorrect choices. |
-| 5 | [Adaptive Learning — standalone HTML](app/Renshi-CISA-Adaptive-Learning.html) | Download and open in a local browser; practise by topic, track gaps, schedule flashcards, complete labs and take timed assessments. [App guide](app/README.md). |
+| 5 | [Complete Learning — standalone HTML instructions](app/README.md) | Download and open in a local browser; practise by topic, track gaps, schedule flashcards, complete labs and take timed assessments. [App guide](app/README.md). |
 | 6 | [Fresh Assessment — 10 pages](assessments/questions/Renshi-CISA-Fresh-Assessment.pdf) | Reserve 48 minutes for the 30-question, closed-book test. Check [solutions](assessments/solutions/Renshi-CISA-Fresh-Assessment-Solutions.pdf) only after completion. |
 | 7 | [Mock Exams — 121 pages](assessments/questions/Renshi-CISA-Mock-Exams.pdf) | Reserve four hours per 150-question exam; take at least two distinct forms without prior exposure. Review [mock solutions](assessments/solutions/Renshi-CISA-Mock-Solutions.pdf) after each sitting. |
 
@@ -151,6 +159,8 @@ python -m pip install -r requirements.txt
 python mastery_data.py
 python build_html.py
 python build_mastery_pdfs.py
+python build_complete_app.py
+node test_complete.js
 python qa_mastery.py
 node test_engine.js
 # Optional: rebuild the original five landscape PDFs:
@@ -165,7 +175,7 @@ The generated companion artifacts live under `source/output/cisa-mastery/` and o
 | --- | --- |
 | Structural checks: 1,136 unique question IDs and stems, valid key, four choices and rationales, topic mapping | Passed |
 | New four PDFs: 118 pages rendered, 90 radio groups, no detected overlapping/clipped text or invalid internal links | Passed |
-| Node simulated application workflows | 11 passed |
+| Node simulated application workflows and complete file integrity | 18 passed for complete edition |
 | Independent technical/SME review | Pending |
 | Candidate pilot and outcome evidence | Pending |
 | Browser/device and accessibility acceptance | Pending |
