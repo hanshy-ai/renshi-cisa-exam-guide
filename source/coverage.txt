@@ -1,0 +1,60 @@
+1A1|Standards, audit ethics|1|4|d11|Professional framework, standard types and ethical application needed more depth.
+1A2|Audit and assessment types|1|4|d11|Service categories mentioned briefly; compare purposes and assurance.
+1A3|Risk-based planning|2|3,5|d11|Risk prioritisation and scope were established.
+1A4|Controls and selection|2|6,7|d12|Control types and tests illustrated; add broader taxonomy and foundations.
+1B1|Audit engagement delivery|1|3,5|d11|Planning covered; resource, milestones and competence insufficient.
+1B2|Testing and sampling|2|6,7,8|d12|Statistical selection, deviation and test direction covered.
+1B3|Obtaining evidence|2|7,9|d12|Evidence quantity, reliability and direction covered.
+1B4|Analytics for audit|1|9|d12|Extract validation covered; CAAT techniques insufficient.
+1B5|Findings and communication|2|9|d13|Finding construction, escalation and follow-up covered.
+1B6|Audit quality programme|1|9|d11|Only brief quality review; ongoing improvement needed.
+2A1|Legal and industry duties|1|13,32|d21|Applicable obligations noted; navigation and framework distinctions needed.
+2A2|IT direction and structure|2|10,11|d21|Decision rights and strategic alignment covered.
+2A3|Policy and operating rules|2|11|d21|Hierarchy and authority covered.
+2A4|Enterprise architecture|1|11,21|d21|Alignment mentioned; baseline, target, roadmap and interoperability underdeveloped.
+2A5|Enterprise risk practices|2|10,12|d22|Risk appetite, ownership, response, measures and loss estimate covered.
+2A6|Privacy programme|2|13|d23|Purpose, rights, data lifecycle and privacy impact covered at revision level.
+2A7|Data ownership and classification|2|13,14|d23|Roles, handling and lifecycle covered.
+2B1|IT resource management|1|12|d22|People and succession brief; budgets, capacity and cost needed.
+2B2|Supplier management|2|14,15|d23|Due diligence, contract, assurance and monitoring covered.
+2B3|IT measures and reporting|2|12,24|d21|KPI/KRI and service reporting distinguished.
+2B4|IT quality management|1|12|d22|QA/QC brief; improvement and operational application needed.
+3A1|Project oversight|2|16,17|d31|Governance, critical path and tradeoffs covered.
+3A2|Investment case and feasibility|2|16,17|d31|Options and benefits covered; expand selection and financial measures.
+3A3|Development approaches|1|18|d31|Agile/sequential brief; lifecycle variants and control implications needed.
+3A4|Application control design|2|18|d32|Input, processing/output and traceability covered.
+3B1|Testing and readiness|2|19,20|d33|Testing levels and UAT covered.
+3B2|Configuration and release|2|18,20|d33|Artefact and release authority covered.
+3B3|Conversion and deployment|2|19,20|d33|Migration, reconciliation and cutover choices covered.
+3B4|Review after implementation|2|16,20|d33|Benefits, cost, controls and ongoing issues covered.
+4A1|IT components|1|21,22|f1|Dependency map useful but hardware, OS, network and compute foundations missing.
+4A2|Asset lifecycle|2|22|d41|Ownership, reconciliation and disposal covered.
+4A3|Job scheduling and automation|2|23|d41|Sequence, retry and completion/exception control covered.
+4A4|Interfaces between systems|2|23|d42|Transfer, reconciliation and idempotency covered.
+4A5|Shadow IT and user tools|2|22|d42|Spreadsheet and shadow IT controls covered.
+4A6|Availability and capacity|2|24|d43|Measurement, uptime, failure and capacity covered.
+4A7|Incident and problem handling|2|21,25|d43|Restore versus permanent treatment covered.
+4A8|Change, configuration and patching|2|25|d43|Authorisation, drift and patch evidence covered.
+4A9|Operational logging|1|25,38,39|d43|Security logs covered; operations logging lifecycle underdeveloped.
+4A10|Service level management|2|24|d41|Service outcomes, agreement and monitoring covered.
+4A11|Database management|1|23|d42|ACID and integrity covered; DBMS foundations and admin controls needed.
+4B1|Business impact analysis|2|26,27|d44|Targets, impact and dependencies illustrated.
+4B2|Systems and operational resilience|2|24,26,27|d44|Resilience dependencies and recovery order covered.
+4B3|Backup/storage/restore|2|28,29|d44|Backup chains, RAID and restoration covered; storage types added.
+4B4|Business continuity planning|2|30|d45|Roles, workarounds, invocation and testing covered.
+4B5|Disaster recovery planning|2|27,28,30|d45|Sites, recovery and exercises covered.
+5A1|Security frameworks and guidance|1|32|d51|Frameworks introduced; programme scope and comparative function thin.
+5A2|Physical/environmental safeguards|2|32|d51|Access, power, cooling and validation covered.
+5A3|Identity and access|2|31,33|d52|Lifecycle, roles, privileges and MFA covered; federation added.
+5A4|Network and endpoint protection|1|34|d53|Safeguards listed; network architecture and protocols assume technical knowledge.
+5A5|Data loss protection|2|37|d55|Data states, coverage and enforcement tested.
+5A6|Data encryption|2|35,36|d54|Key direction, hashing and lifecycle covered.
+5A7|Public key trust|2|35,36|d54|RA, CA, signature and revocation covered.
+5A8|Cloud and virtualisation|1|31,37|d55|Shared responsibility clear; hypervisors and containers assume foundations.
+5A9|Mobile, wireless and IoT|1|34|d53|Controls brief; protocols, device management and OT risk expanded.
+5B1|Security awareness|1|39|d56|Social engineering and completion noted; programme effectiveness insufficient.
+5B2|Attack methods|1|39|d56|A few broad examples; threat vocabulary and categories thin.
+5B3|Security tests|1|39|d56|Scan versus penetration distinction; methods and limitations needed.
+5B4|Security monitoring|2|38,39|d56|Source-to-case and error types covered.
+5B5|Security incident response|2|38,40|d57|Authorised response, containment, recovery and lessons covered.
+5B6|Evidence and forensics|2|40|d57|Integrity and custody covered; acquisition methods added.

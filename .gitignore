@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+source/output/pdf/
+source/output/cisa-mastery/*.pdf
+source/output/cisa-mastery/*.html
+source/tmp/pdfs/mastery-qa/
+source/tmp/pdfs/landscape/*.png
+# Never commit identifiable pilot submissions, local progress or credentials.
+private/
+.env
+.env.*
+*.local.json

@@ -1,0 +1,18 @@
+{
+  "method": "Node VM simulated DOM and local storage; no actual browser runtime available",
+  "passed": 11,
+  "tests": [
+    "all item IDs, question structure, blueprint and reserved groups",
+    "dashboard shows actual study-gate counts",
+    "adaptive selection excludes reserved assessments and respects domain",
+    "mastery mode and confidence/answer feedback",
+    "baseline starts reserved 30 items and hidden rationales",
+    "resume across view transitions and first-attempt score including blanks",
+    "fresh weighted assessment, auto timeout and retake protection",
+    "flashcard schedule and learning status",
+    "lab notes and rubric self scoring",
+    "official score range, local persistence, import validation",
+    "synthetic perfect evidence meets all study gates, first attempt only"
+  ],
+  "limitations": "Visual/browser E2E not executed: installed Chromium wrapper pointed to missing binary. Synthetic test outcomes are not learner results."
+}

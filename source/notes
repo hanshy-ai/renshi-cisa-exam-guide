@@ -1,0 +1,361 @@
+1|Independence and the audit mandate|Planning
+An auditor can advise on risks and review proposed controls. Once the auditor makes the operating decision, a later assurance review can turn into a review of their own work.
+Concept|What to look for in the scenario
+Audit charter|The governing body approves the mandate, authority and responsibilities of internal audit. Look for access to people, records and premises, plus a route to raise unresolved restrictions.
+Independence|Structure protects audit from interference. Functional oversight by the board or audit committee matters when management controls funding, scope or the release of findings.
+Objectivity|Personal interests, gifts and prior operational duties can bias judgement. Disclose actual or perceived conflicts and arrange safeguards such as reassignment.
+Professional care|Use ISACA’s IT Audit Framework (ITAF) and other applicable standards. Explain material departures. Seek competent help where needed. Protect confidential evidence and disclose material facts through authorised channels.
+Type of work|Assurance reaches an independent conclusion against criteria. Advisory work helps management decide. Compliance checks obligations, operational audits assess effectiveness and efficiency.
+When access is blocked|A payroll manager refuses access to employee records. Clarify the reason and explore secure alternatives. If these cannot support the objective, escalate the scope restriction and explain its effect on the conclusion.
+A project sponsor asks internal audit to participate in a new payment system. Which role BEST preserves the team’s ability to audit the system later?
+Define the acceptable residual risk after the control review.|Approve the exceptions identified during user acceptance testing.|Advise the owner on gaps in the proposed controls.|Decide which of two competing control designs should be adopted.
+C|The auditor may assess gaps. Setting acceptable risk, approving exceptions and deciding the design all make audit responsible for decisions it may later review.
+
+1|Risk-based planning and materiality|Planning
+Start with the business outcome that could fail. Define the claim you need to test before deciding which systems to visit, how many items to sample or which tool to use.
+Planning decision|How it changes the audit
+Audit universe|List auditable processes, services and dependencies, including providers. Rank them using impact, likelihood, recent change, prior findings and mandatory coverage.
+Engagement scope|Set an objective, criteria, time period, locations and exclusions. Agree milestones, skills, access and reporting routes. Adapt the work programme if the risk changes.
+Inherent risk|Exposure before controls. High payment volume and irreversible transfers increase exposure even when the current approval process looks strong.
+Control risk|The risk that relevant controls fail to prevent or detect and correct a material error in time. Residual business risk is the exposure remaining after responses.
+Detection risk|The risk that audit procedures miss a material issue. To keep audit risk low when inherent and control risk are high, seek stronger evidence and accept less detection risk.
+Materiality|An issue is material if it could influence a decision. Amount, regulatory impact, safety, fraud indicators and access to critical systems can each change that judgement.
+Small amount, large exposure|A $2 test payment used a route that bypasses every approval limit. Establish who can use that route, the value it can carry and whether it has been used elsewhere. The observed loss alone understates the risk.
+An audit team discovers that a key automated approval rule could be changed without review throughout the period. What is the BEST adjustment to its audit approach?
+Test transactions directly and reduce reliance on the rule.|Reperform the rule against a test file using today’s production settings.|Expand testing of approved change tickets for the application.|Rely on the rule if business users confirm they saw no errors.
+A|The approval rule could have changed without a ticket, and today’s result cannot establish history. Direct testing addresses the exposure while the team evaluates the extent of unauthorised changes.
+
+1|Control design and operating evidence|Planning and execution
+Separate three claims. A control could address the risk as designed, it has been put in place, and it worked consistently throughout the period. Each claim needs different evidence.
+Distinction|What the control or procedure actually does
+Preventive|Stops an unwanted event before it completes. A system blocks users from releasing payments they created. A warning that users can dismiss offers less protection.
+Detective|Identifies something that has happened. A daily report flags payments released by their creator. Check who reviewed it, how quickly and what happened next.
+Corrective|Repairs the effect of an event or restores service. A controlled reversal corrects an erroneous posting. A deterrent such as a monitoring notice instead discourages misuse.
+Compensating|An alternative mitigates the same risk when the preferred control is impractical. Evaluate independence, completeness, timing and whether losses can still be prevented or recovered.
+General vs application|IT general controls govern access, changes and operations across systems. Application controls enforce transaction rules. Weak change controls may undermine reliance on an automated rule.
+Control vs substantive test|A control test asks whether the reviewer approved each change on time. A substantive test independently compares resulting prices with contract terms to find actual misstatements.
+A walkthrough has limits|Watching one analyst process one refund helps confirm implementation. To support a year-long conclusion, test transactions across staff, shifts and rule versions, including overrides and failed attempts.
+A policy requires two approvals before each large refund. Which procedure BEST tests operating effectiveness over the past year?
+Review all approval records for two different manager IDs.|Inspect the current rule, then reperform a refund above the threshold.|Trace a selection of approved requests to their final payment dates.|Sample releases across the year and verify two distinct prior approvals.
+D|Starting with releases can catch refunds that bypassed the workflow entirely. Sampling approval records misses that population. Current settings cannot establish past operation.
+
+1|Sampling and the population|Execution
+Define the population, sampling unit, exception and tolerable error before selecting items. A random sample of an incomplete file still leaves a gap in coverage.
+Method or risk|When it matters
+Attribute sampling|Estimates the rate of a yes/no condition, such as missing approval. For the same design, greater confidence or a lower tolerable deviation rate generally requires a larger sample.
+Variables sampling|Estimates a numerical amount, such as total invoice overstatement. Stratifying by value or risk can reduce variation. Test unusually large items separately where appropriate.
+Discovery sampling|Designed to give a stated chance of finding at least one occurrence at a specified rate. Useful for rare, serious exceptions. A clean sample cannot prove zero occurrences.
+Selection|Random selection supports statistical inference with a sound design. For systematic selection, use a random start and check periodicity. Targeted selections rarely justify population estimates.
+Sampling risk|Overreliance on an ineffective control threatens audit effectiveness. Underreliance on a working control usually increases effort. A poor test or a misread record is a non-sampling error.
+Interpreting results|Investigate the nature and cause of deviations. Compare the statistical upper deviation limit with tolerance when using that method. Reassess reliance and extend work when justified.
+Two exceptions in 80 items|The observed rate is 2.5%. A 3% tolerance does not automatically mean the control passed. The upper limit at the chosen confidence level can exceed 3%, and one deliberate override may be significant in its own right.
+An auditor selects every seventh daily reconciliation from a random starting date. Weekend staffing differs materially. What is the GREATEST concern?
+The auditor should use variables sampling for a yes/no control.|The interval can repeatedly select the same weekday.|A random start always overrepresents weekends.|Larger populations require a fixed percentage sample.
+B|A seven-day interval repeats a single weekday. A random start changes which day that is. Sampling across weekday and weekend groups can address the staffing difference.
+
+1|Evidence, reporting and follow-up|Execution
+A good workpaper lets a competent reviewer reconstruct the objective, source, selection, procedure, result and conclusion. The strongest evidence depends on the claim being tested.
+Audit step|How to make the conclusion defensible
+Assess evidence|Sufficiency concerns quantity. Appropriateness concerns relevance and reliability. Direct observation is time-bound. Corroborate explanations with independent records or reperformance.
+Choose direction|Trace source events forward to test completeness. Vouch recorded items back to supporting evidence to test occurrence or validity. Reverse the direction and the question changes.
+Validate analytics|Reconcile extracts to independent totals. Check filters, joins, duplicate keys, timestamps and missing records. Save the query and resolve exceptions before treating them as findings.
+Write the finding|State the criterion, observed condition, cause and business effect. Confirm facts with the owner, recommend a response and record management’s action, owner and due date.
+Escalate and close|Raise urgent exposure promptly through agreed channels. Follow up with evidence that risk has fallen or an authorised person accepted it. Report unresolved excessive risk to oversight.
+Improve audit quality|Supervisory review checks whether evidence supports conclusions. Periodic quality assessments look for recurring weaknesses in audit methods, competence and follow-up.
+A closed ticket can mislead|A team closes a finding after publishing a new leaver procedure. Retest recent departures against live access and revocation timestamps. If stale access persists, the intended risk reduction has yet to occur.
+The objective is to find shipments missing from the billing system. Which procedure BEST addresses it?
+Trace dispatches to invoices and review unmatched records.|Vouch a sample of invoices to signed delivery records.|Investigate all missing numbers in the invoice sequence.|Match recorded sales to corresponding cash receipts.
+A|The dispatch population includes shipments that never generated invoices. Even a perfect invoice sequence can omit a shipment for which no invoice number was ever assigned.
+
+2|Governance and decision rights|IT governance
+When several people could act, separate the person who sets direction, the person who runs the process and the person who gives independent assurance.
+Role or document|Decision or evidence to expect
+Governing body|Evaluates stakeholder needs, directs strategy and monitors results. Approves risk appetite and checks that management acts when exposure moves outside agreed limits.
+Executive management|Turns direction into funded plans, assigns accountable owners and monitors execution. A steering committee can resolve competing business priorities within delegated authority.
+Business owner|Defines value, process requirements and acceptable outcomes. An authorised risk owner decides how to treat residual exposure within delegated limits.
+IT and assurance|IT delivers services and operates controls. Risk and compliance functions support and challenge management. Internal audit independently evaluates governance and control.
+Policy hierarchy|Policy states intent. A standard sets mandatory criteria. A procedure gives steps. A guideline offers advice. Compare written requirements with observed practice and approved exceptions.
+Strategy and architecture|COBIT helps assess governance and management of enterprise IT. Compare business goals with the investment portfolio and the transition from current to target architecture.
+Three green projects, one missed goal|A retailer delivers three systems on budget, yet checkout times increase. Trace the business objective to a named owner, a baseline and an outcome measure. A project status report alone cannot demonstrate strategic alignment.
+Two business units want the same scarce delivery team. Both proposals meet technical standards. Who is BEST placed to resolve priorities under a delegated portfolio mandate?
+The enterprise architect who reviewed both designs.|The audit manager responsible for project assurance.|The business and IT steering committee.|The supplier providing most of the developers.
+C|A delegated steering committee can weigh enterprise value, capacity and risk across business units. The architect supplies technical input. Audit should remain independent of the choice.
+
+2|Risk decisions and performance|Governance and management
+Look for the threshold that changes a decision. A dashboard becomes useful when its owner can explain the measure, its reliability and the action a breach triggers.
+Concept|Use in a decision
+Appetite and tolerance|Appetite expresses the risk an organisation is willing to take in pursuit of objectives. Tolerance translates that direction into acceptable variation or limits for a specific objective.
+Risk response|Avoid the activity, reduce likelihood or impact, share financial consequences, or explicitly accept remaining exposure. Record the owner, review date and trigger for reassessment.
+Risk register|Connect a cause, event and consequence to an asset or process. Record inherent risk, controls, residual exposure and action. Escalate decisions above delegated authority.
+KPI and KRI|A key performance indicator measures delivery against a goal. A key risk indicator warns of changing exposure. The same metric can serve either purpose depending on its use.
+Quality and resources|Quality assurance reviews the process that produces a service. Quality control checks its outputs. Review skills, workload, succession and cross-training when delivery relies on one specialist.
+Using annual loss estimates|A $200,000 asset with an estimated 25% loss per incident has a single loss expectancy of $50,000. At 0.2 incidents per year, annualised loss expectancy is $10,000. Check assumptions and tail risks before using the figure to justify spending.
+A system owner accepts a six-month delay to a critical fix. The exposure exceeds the owner’s delegated limit. What should the auditor recommend FIRST?
+Close the issue if the owner has signed a funded remediation plan.|Refer the documented exposure to the authorised decision-maker.|Obtain a technical assessment that the delay is operationally feasible.|Ask procurement to determine whether insurance will cover the exposure.
+B|The owner lacks authority. Technical feasibility and insurance are useful inputs but cannot cure an invalid decision. A closure based on a planned fix leaves the current exposure unresolved.
+
+2|Privacy and data ownership|IT governance
+Follow a sensitive record from collection through use, transfer, retention and disposal. At each step identify the business purpose, applicable obligation, decision-maker and evidence.
+Responsibility|What an auditor should verify
+Legal obligations|Map jurisdictions, contracts and sector rules to the processes they affect. Use qualified advice for interpretation. A generic framework cannot establish compliance with a specific obligation.
+Owner and steward|The business data owner determines classification and access rules. A steward maintains definitions, quality and lineage. A custodian implements storage, security and disposal controls.
+Collection and reuse|Document purpose and applicable authority. Minimise fields, explain relevant uses and assess privacy impact before a material new use. Consent is one possible basis under some regimes.
+Handling|Tie each classification to access, transfer, encryption, retention and disposal requirements. Test actual permissions and exports, including data sent to partners and non-production environments.
+Lifecycle|Apply retention schedules and legal holds, restrict archived access and verify disposal. Reconcile redundant copies, including downstream extracts and backup expiry arrangements.
+De-identification|Pseudonyms replace identifiers but may allow re-linking. Assess re-identification using other available attributes. Removing names alone may leave a unique combination of age, role and postcode.
+A new use for old records|A team wants to train an internal model on historic support chats. Check whether the purpose is permitted, which fields are needed and who receives them. Assess whether model outputs could reveal personal information.
+A database administrator receives a request to downgrade the classification of salary data for broader sharing. Who is BEST placed to authorise the change under the classification policy?
+The storage administrator.|The internal auditor who last reviewed payroll.|The requester’s application developer.|The designated business data owner.
+D|The owner evaluates business sensitivity and obligations under policy. The custodian can implement the approved classification. Access to the database confers no authority to redefine sensitivity.
+
+2|Outsourcing and supplier assurance|IT management
+Outsourcing changes who operates a control. The customer still needs evidence that the service meets its business, security, continuity and compliance obligations.
+Review point|What to inspect
+Before selection|Assess service criticality, provider viability, concentration, fourth parties, data locations and resilience. Identify what would happen if two suppliers used the same underlying platform.
+Contract|Specify measurable service levels, reporting, security duties, event notification, recovery targets, evidence access, subcontractor obligations, return or deletion of data and exit support.
+SOC report purpose|SOC 1 addresses controls relevant to user entities’ financial reporting. SOC 2 addresses selected trust services criteria such as security and availability. Read the actual scope and opinion.
+Type 1 vs Type 2|Type 1 evaluates design as of a date. Type 2 also examines operating effectiveness over a period. Match systems, regions, dates, exceptions and excluded subservice organisations to your use.
+Customer duties|Identify complementary user entity controls assumed by the provider. Test them locally. For an uncovered period, assess changes and obtain enough additional evidence to address the gap.
+Ongoing oversight|Recalculate performance from underlying events, follow up exceptions and rehearse exit. A credible exit test shows data can be retrieved in a usable format and the business can continue.
+When a clean report falls short|A provider’s report covers hosting but excludes the identity platform used for privileged access. Obtain assurance over that dependency and evaluate local administration. A clean opinion only covers the stated boundary.
+A relevant SOC 2 Type 2 report assumes customers revoke access promptly. What is the BEST next step for an auditor assessing the customer’s controls?
+Trace departing employees to account and session revocation records.|Obtain the provider’s list of disabled accounts and confirm each relates to a leaver.|Inspect the provider’s annual review of its own administrator permissions.|Review the customer’s monthly certification of current active users.
+A|Starting with departures can reveal missed revocations and delays. Sampling disabled accounts misses omissions. A monthly review may miss access that persisted for several days.
+
+3|Business case and project oversight|Acquisition and development
+Before examining delivery progress, establish why the investment was approved, which alternatives were considered and who will demonstrate that the benefits arrived.
+Decision point|Evidence worth asking for
+Business case|Compare the status quo, purchase, build and outsource options. Include lifecycle costs, expected benefits, dependencies, risk, assumptions and the baseline used to measure improvement.
+Feasibility|Technical feasibility asks whether it can work. Operational feasibility asks whether people can use and support it. Economic, legal and schedule constraints may each rule out an option.
+Financial measures|Net present value discounts future net cash flows to today. Payback focuses on recovery time and can miss later costs or benefits. Test sensitivity to adoption, delays and continuing licence costs.
+Governance|The sponsor champions value and secures resources. The project manager coordinates scope, cost, risk and schedule. A steering group decides significant exceptions within its mandate.
+Delivery health|A critical path determines the shortest feasible project duration under the schedule assumptions. A delay on a task with unused float may have no effect on the completion date.
+Change decisions|Record the proposed change, effect on scope, schedule, controls and benefits, approval and revised baseline. Sunk expenditure alone is a poor reason to keep funding an unviable project.
+A benefit with no baseline|A new workflow promises to halve assessment time. Before funding, define the start and end events, current median, case mix, target date and owner. Otherwise even a successful launch can leave the benefit impossible to verify.
+A regulator withdraws a requirement that justified most of a project’s benefits. The project is 70% complete. What is the BEST recommendation?
+Complete it because a majority of costs have been incurred.|Remove all regulatory controls from the current design.|Ask the sponsor to reassess remaining costs, benefits and alternatives.|Wait for the post-implementation review to reconsider the business case.
+C|The investment rationale has changed. The sponsor needs an updated case while there is still a choice. Past expenditure cannot establish that further spending creates value.
+
+3|Development and application controls|Acquisition and development
+Follow one material business requirement from approval to design, implementation and a recorded test. Then ask what happens to invalid, duplicated or interrupted transactions.
+Area|Control objective and test
+Delivery method|Sequential projects often use formal stage approvals. Agile teams can show backlog priorities, acceptance criteria, review outcomes and completed increments. Both need traceability and accountable decisions.
+Automated delivery|Inspect repository permissions, independent review, automated builds and deployment rights. Establish that only approved, tested artefacts can move into production and that bypasses are visible.
+Input controls|Validity checks compare with authorised records. Range checks enforce limits. A check digit can catch some entry errors. Required fields support completeness of individual records.
+Processing controls|Record counts detect missing or extra items. Financial totals reconcile value. A hash total adds numeric, non-financial fields such as account numbers. It is a batch check, distinct from a cryptographic digest.
+Output and rejects|Restrict reports to authorised recipients. Reconcile accepted, rejected and pending items to input. Check that corrections are approved and resubmissions cannot duplicate successful transactions.
+Automated decisions|For a rules engine or model, inspect data lineage, approved thresholds, test cases, override logs and monitoring for drift. Reproduce selected decisions using the version active at the time.
+How a batch can balance twice|Two invoices for $500 are processed. One is duplicated and the other omitted. Both the count and dollar total still agree. Matching unique invoice identifiers and checking duplicates exposes the substitution.
+A payment file is split between two processors. Totals are correct overall, but some payments may have gone through the wrong processor. Which test BEST targets this risk?
+Compare the daily amount sent to each processor with its prior average.|Match each payment’s expected route to the processor’s receipt.|Reconcile combined processor receipts with the payment file by ID.|Compare the number of accepted payments with the approved batch count.
+B|The expected route must come from the approved routing rules. Matching IDs across both processors proves arrival somewhere, while only a route-specific match tests correct allocation.
+
+3|Testing, migration and go-live|Implementation
+A release needs business acceptance, technical readiness and a way to recover if cutover fails. Treat each as a separate decision with its own evidence.
+Checkpoint|What it establishes
+Test levels|Unit tests check a component. Integration tests check interactions. System tests exercise the whole solution. Regression tests look for damage to existing functions after change.
+Business acceptance|Representative users execute realistic scenarios against approved requirements, including errors and exceptions. The authorised business owner accepts fitness for use and unresolved business risks within limits.
+Migration|Approve mappings, cleanse source data, rehearse conversion and reconcile counts, values and key fields. Review rejects, opening balances and changes made between the trial and final cutover.
+Deployment options|Parallel operation compares old and new outputs at extra cost. A pilot limits exposure to a group. Phasing limits scope per wave. Direct conversion concentrates disruption at one cutover.
+Release decision|Check approved versions, training, support readiness, data protection and recovery. Set a measurable rollback trigger, decision authority and treatment for transactions created after the switch.
+After implementation|Once outcomes are measurable, compare actual benefits, costs, control operation and incidents with the case. Assign unresolved work. Technical completion alone cannot prove value.
+A rollback that loses orders|An online shop can restore yesterday’s database in minutes. Ask how it will capture and replay orders accepted since cutover, avoid double charging and reconcile with its payment processor before reopening.
+A migration matches total balances and record counts. Users report that some balances appear under the wrong customer. Which test is MOST useful?
+Recalculate totals by region and compare with the migration sign-off.|Review sign-off on the conversion mapping and exception rules.|Compare the set of unique customer identifiers in the two systems.|Reconcile balances by customer ID across source and target.
+D|The same customer IDs can exist in both systems with balances swapped between them. Matching each key to its value tests the reported defect directly.
+
+4|Assets, dependencies and shadow IT|Operations
+Start with a critical business service and work outwards. An asset register is only useful if it captures the components the service actually needs and identifies who looks after them.
+Audit area|Test the coverage
+Asset lifecycle|Look for an owner, identifier, location, classification, support status and disposal evidence. Reconcile purchases, discovery data, device management, cloud billing and the asset register.
+Service dependencies|Map application, database, operating system, virtual host, storage and network links. Add less visible dependencies such as identity, name resolution, certificates, time and third-party services.
+Configuration records|An inventory identifies assets. A configuration management database can record their relationships and approved states. Reconcile actual settings to baselines and authorised changes.
+Shadow IT|Unapproved cloud tools or devices may bypass retention, access, backup and incident processes. Assess the information involved and the reason for use before planning a controlled transition.
+End-user computing|For critical spreadsheets, control access, separate inputs from formulae, lock logic, version changes and independently validate outputs. Include macros, local scripts and low-code workflows.
+End of support|Identify unsupported components, the services that depend on them and a funded exit date. Check isolation, monitoring, exceptions and risk ownership while replacements are pending.
+A service the register missed|Finance pays a small monthly fee for a form builder that collects bank details. The spend is immaterial, but the records are sensitive. Start by mapping data flows, sharing permissions, retention and ownership.
+An auditor wants to assess the completeness of the cloud inventory. Which starting population is MOST useful?
+The approved cloud inventory signed off by each service owner.|Change tickets that reference approved cloud account IDs.|The central monitoring platform’s list of enrolled workloads.|Billing, cloud account listings and sign-in records combined.
+D|Reconcile independent sources to the inventory and investigate gaps. Owner sign-off and monitoring enrolment may both draw from the same incomplete register.
+
+4|Batch jobs, interfaces and databases|Operations
+A successful job status may only mean the scheduler saw a completion signal. Establish whether every authorised transaction arrived once, intact, on time and in the correct account.
+Control point|What failure would the evidence reveal?
+Scheduling|Review execution order, service accounts, dependencies, cut-off times and alerts. Check that operators cannot change approved job logic or suppress failures without detection.
+Transfer|Sequence numbers identify missing or repeated files. Sender and receiver acknowledgements support delivery. Validate file integrity and reconcile source, received, accepted and rejected totals.
+Restart and retry|A checkpoint records safe progress. An idempotent operation can be repeated without duplicating its effect. Check retry limits, duplicate detection and ownership of unresolved queues.
+Database integrity|Primary keys enforce unique row identity. Foreign keys enforce valid references. Constraints limit allowed values. Review privileged exceptions that could allow invalid data.
+ACID properties|Atomicity means all or none. Consistency preserves defined rules. Isolation controls interaction between concurrent transactions. Durability preserves committed changes after failure.
+Privileged changes|Restrict direct database updates. Require authorisation, independent review and protected audit records. Compare unusual changes with application transactions and approved support work.
+A queue that looks empty|A batch sends 10,000 records. The receiver posts 9,970 and rejects 30. All records are accounted for, yet 30 business transactions remain incomplete. Inspect ownership, correction, reprocessing and final reconciliation.
+A payment commits at the bank but the acknowledgement times out. Which design BEST prevents a duplicate charge on retry?
+Require a second operator to approve requests that time out.|Have the bank reject duplicates using a stable payment ID.|Assign a new reference to each attempt for complete traceability.|Compare bank postings with internal payments after each batch.
+B|The recipient can recognise an already committed ID. A new reference on every attempt can obscure a duplicate. Reconciliation detects a charge only after it posts.
+
+4|Availability, capacity and service levels|Operations
+Measure service where the business experiences it. An operational server can still leave every customer unable to complete a transaction.
+Measure|What to check
+Service level agreement|An SLA defines agreed outcomes, hours, scope, exclusions and remedies. An operational level agreement assigns internal support commitments. Align upstream contracts with the end-to-end target.
+Availability|For a stated service window, divide available time by agreed time. Verify outage start, restoration, planned exclusions and partial outages. Match the measurement point to the service users need.
+Reliability and repair|Mean time between failures measures a repairable system’s operating interval between failures. Mean time to repair or restore reflects recovery speed. Confirm how the organisation defines each clock.
+Capacity|Review peaks, trends, forecast demand and headroom for failed components. An average can hide saturation at payroll cut-off. Check response time, queue depth, error rates and binding quotas.
+Resilience|Redundancy supports continued service only if failure paths are independent. Inspect shared power, identity, network, storage and management dependencies. Test operation under reduced capacity.
+Monitoring|Synthetic transactions simulate user journeys. Real-user telemetry captures actual experience. Compare both with incident records and provider reports when deciding whether the target was achieved.
+Calculate the downtime budget|For a 30-day month at 24 hours a day, the window is 43,200 minutes. At 99.9% availability, permitted downtime is 43.2 minutes. A 50-minute outage breaches that target if all 50 minutes count.
+The hosting SLA reports 100% uptime. Customers could not submit orders for two hours because an external identity service failed. Which measure BEST reflects customer impact?
+Successful end-to-end order submissions during the service window.|Processor utilisation on the web servers.|Monthly uptime of the database cluster.|Mean time to replace a failed storage device.
+A|Successful submissions measure the business transaction across its dependencies. Hosting may genuinely have met its narrower contract while the customer-facing service failed.
+
+4|Incidents, problems and change|Operations
+An incident team restores service. Problem management investigates why failures recur. Change management controls the risk of altering a live environment. A single outage can involve all three.
+Process|Evidence and common failure
+Incident|Prioritise by impact and urgency. Record ownership, escalation, communication and restoration. A workaround may restore service while the underlying problem stays open.
+Problem|Analyse recurring incidents, document known errors and workarounds, identify root causes and track permanent corrections. Check whether recurrence actually falls after the fix.
+Normal change|Inspect business justification, risk and dependency analysis, test results, independent authorisation, deployment evidence, rollback planning and post-change validation.
+Emergency change|Use an authorised expedited route. Preserve attribution and testing appropriate to the urgency. Check retrospective review, documentation and removal of temporary access within policy.
+Patch management|Match advisories to the asset population. Prioritise exposure, active exploitation, business impact and mitigating controls. Test, deploy, verify the installed state and track exceptions to expiry.
+Configuration drift|Compare observed configuration with the approved baseline. Match changes back to the request and release record. Investigate live changes without tickets, including direct console changes.
+A misleading patch rate|A dashboard shows 99% success for enrolled devices. Reconcile enrolment to the full estate, including offline and unsupported systems. One omitted internet-facing service could dominate the residual exposure.
+Which procedure BEST identifies unauthorised production changes that never entered the ticketing system?
+Reperform risk assessments for a sample of high-impact change tickets.|Trace approved release requests to deployment timestamps and build IDs.|Match production change logs back to approvals.|Review every deployment reported by the approved release pipeline.
+C|Start with protected logs of actual changes. The approved pipeline can miss direct console changes, and even complete ticket testing cannot expose changes with no ticket.
+
+4|Impact analysis and recovery targets|Business resilience
+A business impact analysis (BIA) estimates how harm grows during disruption. Business owners define minimum service and time limits. Technology teams use those limits to design and test recovery.
+Term|Which question does it answer?
+BIA vs risk assessment|A BIA asks what happens if a process stops for an hour, a day or longer. Risk assessment considers threatening events, likelihood and impact. Use both to choose an appropriate strategy.
+Maximum tolerable downtime|MTD is the outer limit before disruption causes unacceptable harm. Consider deadlines, safety, legal obligations, lost revenue and knock-on effects. Different processes can have different limits.
+Recovery time objective|RTO is the target elapsed time to restore the agreed service after disruption. Check where the clock starts, what level of service counts and whether dependencies recover in time.
+Recovery point objective|RPO defines the acceptable loss of recent data expressed in time. Compare the disruption time with the latest consistent, recoverable data point. Backup frequency alone is only a design input.
+Work recovery time|Allow for validation, manual-entry reconciliation and backlog after technical restoration. When these follow serially, budget system RTO plus work recovery time within the business limit.
+Recovery order|Recover prerequisites before dependent services. A critical payments application may need identity, network connectivity, data and bank links before it can process a single instruction.
+Two clocks, one outage|A system fails at 14:00. The latest recoverable record is from 13:40 and service returns at 15:10. The data gap is 20 minutes and downtime is 70 minutes. The team misses a 15-minute RPO but meets a 90-minute RTO.
+A process can tolerate eight hours of disruption. After the system returns, staff need three hours for mandatory checks before service can resume. What is the longest system RTO that fits, with no buffer?
+Three hours.|Five hours.|Eight hours.|Eleven hours.
+B|Eight hours less three hours of sequential checks leaves five for system restoration. The RPO would describe tolerable data loss and cannot be inferred from these figures.
+
+4|Backups, storage and restoration|Business resilience
+Ask for the most recent successful restore of a usable business service. Backup logs show that jobs ran. A restore test reveals whether data, keys, software and dependencies work together.
+Technique|Recovery consequence
+Full backup|Copies the complete selected data set. Restoring the backup gives its captured state. Later transaction logs or other copies may be required to meet a tighter recovery point.
+Incremental|In a conventional chain, captures changes since the last full or incremental backup. Restore the full and each required increment in order. A missing link can break the recovery chain.
+Differential|Captures changes since the last full backup. Restore the full and the latest applicable differential. Differential size typically grows until the next full backup.
+Replication|Synchronous replication normally waits for remote acknowledgement. Asynchronous replication can lag. A replica can faithfully copy a mistaken deletion, so retain independent recovery points.
+Disk redundancy|RAID 0 stripes without redundancy. RAID 1 mirrors. RAID 5 tolerates one disk failure and RAID 6 two. RAID 10 stripes across mirrors. None provides historical versions by itself.
+Recovery assurance|Protect separate copies from alteration and shared administrator failure. Test access to recovery keys, application-consistent restoration, record integrity and elapsed time in an isolated environment.
+The missing Wednesday backup|Sunday is full. Monday to Thursday are incremental. A missing Wednesday increment puts Thursday recovery at risk even if Thursday’s job succeeded. With conventional daily differentials, Sunday plus Thursday would suffice.
+A payroll database has synchronous replication. An authorised user accidentally deletes a table and both replicas reflect the deletion. Which capability BEST addresses the loss?
+A live copy in a separate region with immediate synchronisation.|A database cluster with automatic failover to a standby copy.|A second storage array using independent physical hardware.|Tested point-in-time recovery from backups and logs.
+D|The business needs a consistent state from before the deletion. Fast failover or another live replica can faithfully reproduce the unwanted change.
+
+4|Continuity plans and recovery tests|Business resilience
+A business continuity plan (BCP) keeps critical activities running. A disaster recovery plan (DRP) restores technology. A convincing exercise shows how people use both while normal services are unavailable.
+Plan or exercise|What it can establish
+Activation and people|Identify decision authority, deputies, escalation thresholds, staff safety, alternate communications, supplier contacts and access to plans when corporate identity or email is down.
+Manual workarounds|Define minimum acceptable output, staffing, fraud controls, record capture and later reconciliation. Check that people can sustain the workaround for the expected disruption.
+Recovery facilities|A cold site provides basic facilities. A warm site has partial capability. A hot site is largely ready. Validate actual data freshness, capacity, connectivity and staffing against targets.
+Walkthrough or tabletop|A structured review or simulated discussion tests roles, decisions and assumptions. Participants can discover missing contacts without ever proving that infrastructure can recover.
+Parallel or interruption|A parallel exercise runs recovery capabilities alongside production. A full interruption exercises actual cutover with greater operational risk. Obtain authority, safety limits and fallback plans.
+Return to normal|Validate restored data with business users, reconcile manual transactions, plan failback, capture timings and assign corrective actions. Retest significant gaps before treating them as resolved.
+A successful test with a hidden dependency|The recovery site met its timing target using identity services in the primary site. If the test scenario assumes loss of that whole site, the evidence overstates readiness. Repeat the exercise with independent authentication.
+A board wants evidence that the recovery environment can process a full payroll run within four hours while normal production processing continues. Which exercise BEST fits?
+Perform a live failover and run payroll at the recovery site.|Run a timed tabletop using expected restoration times from each supplier.|Run a timed parallel payroll at full volume and reconcile results.|Validate database restoration time and estimate processing from CPU capacity.
+C|A live failover might demonstrate capability but violates the requirement to leave production running normally. A timed parallel run tests the real workload and checks accuracy.
+
+5|Security frameworks and physical controls|Asset security and control
+Begin with the asset and what must stay true about it. Choose a control for the relevant threat, then identify evidence that the control actually protects the asset.
+Control area|Distinction and audit approach
+Security objectives|Confidentiality limits disclosure. Integrity protects against unauthorised alteration or destruction. Availability supports timely access. Classify the main impact in the scenario before choosing a safeguard.
+Frameworks|NIST CSF 2.0 organises outcomes under Govern, Identify, Protect, Detect, Respond and Recover. ISO/IEC 27001 sets requirements for an information security management system. Check scope before relying on certification.
+Control selection|Compare the risk assessment with the approved control baseline, applicable obligations and exceptions. A framework maps objectives. A configuration or operating record shows what was implemented.
+Physical access|Inspect access zones, badge approvals, visitor escort, entry records and periodic removal of access. A controlled vestibule can restrict tailgating. Video supports detection and investigation.
+Environment|Look for temperature, humidity, water and fire detection, alarm routing and maintenance. Inspect test evidence for cooling and power under realistic load. Shared dependencies can defeat redundant equipment.
+Power and media|An uninterruptible power supply bridges short interruptions. Generators support longer outages subject to fuel and maintenance. Track media transfers, sanitisation and disposal to the specific asset.
+The generator ran. The room still failed.|A test report shows the generator started. Cooling equipment lost power because it was outside the backed-up circuit. Assess the load and dependencies needed to keep the whole service operating.
+Which evidence BEST demonstrates that a server room can sustain its critical load during a prolonged utility outage?
+A recent controlled transfer test covering computing, cooling and fuel arrangements.|An annual invoice for generator maintenance.|A list of servers with dual power supplies.|The published battery life of an unloaded power unit.
+A|The transfer test exercises the actual dependency chain. Maintenance and design information support readiness, but they cannot establish that the required load operated through the transition.
+
+5|Identity, privilege and access reviews|Asset security and control
+Identification makes a claim. Authentication verifies it. Authorisation determines allowed actions. Accountability requires reliable attribution of those actions to a person or service.
+Topic|What to distinguish
+Access models|Discretionary access lets owners grant rights. Mandatory access enforces centrally defined labels and clearances. Role-based access groups permissions by job. Attribute-based rules can include context such as device or location.
+Authentication|Multiple factors use different categories such as knowledge, possession and inherence. Two passwords are one category. Single sign-on reduces repeated sign-ins and increases dependence on the identity provider.
+Joiners and movers|Require owner approval and least privilege. On transfer, compare old and new effective rights, including inherited groups. Combining permissions may defeat segregation of duties even when each role is valid.
+Leavers|Reconcile authoritative departure records to directory, cloud, local and remote access. Review active sessions, tokens, shared secrets and exceptions. A disabled directory account may leave other access usable.
+Privileged access|Use attributable admin identities, time-limited elevation and protected logs. Control emergency access, review its use and verify expiry. Assign an owner and credential lifecycle to service identities.
+Recertification|Owners need the complete population, meaningful permission descriptions and evidence that rejected rights were removed. An approval timestamp cannot show that reviewers understood effective access.
+One user, two valid roles|A buyer changes jobs and retains the ability to add suppliers while gaining payment release rights. Evaluate the combined capability. Removing a single menu item may leave an equivalent route through a group or API.
+An auditor suspects access accumulates when staff transfer between departments. Which test provides the BEST evidence?
+Compare the approved role catalogue with the segregation-of-duties matrix.|Vouch a sample of active entitlements to their original approvals.|Review the latest access certification completed by each department head.|Trace transfers to effective rights before and after each move.
+D|Original approvals may have been valid for the old job. Comparing effective permissions over the transfer captures retained group memberships and direct grants a role catalogue might miss.
+
+5|Networks, endpoints and connected devices|Asset security and control
+A network diagram states the intended boundary. Effective rules, device state and approved test evidence show whether traffic and access follow that boundary in practice.
+Control|What to verify
+Segmentation|Separate trust zones and permit documented flows. Compare rule order, broad exceptions, expiry dates and actual traffic to the approved architecture. Include cloud routes and remote access.
+Firewalls and detection|A firewall applies traffic rules. A passive intrusion detection system alerts. An inline prevention system can block. Assess placement, visibility, response and the business impact of false positives.
+Endpoints|Check hardened baselines, updates, disk protection, local administrator rights and monitoring health. Reconcile endpoint detection and response (EDR) coverage to the asset inventory, including offline devices.
+Wireless|Separate guest and corporate access. Verify enterprise authentication, approved wireless settings, access point inventory and investigation of unauthorised devices. A hidden network name offers little assurance.
+Mobile and BYOD|For personally owned devices, examine enrolment, work-data separation, compliance checks and selective wipe. Test loss and departure procedures without exposing unrelated personal data.
+Internet of Things|Assign owners, restrict communications and manage credentials, firmware support and replacement. Where updates are unavailable, assess isolation and monitoring against the remaining exposure.
+A dashboard with the wrong denominator|The EDR console shows every enrolled device is healthy. Procurement and network records show 110 more devices than the console. Determine whether those devices are in scope before concluding coverage is complete.
+Guest Wi-Fi must allow internet access while preventing access to internal applications. Which evidence BEST supports that requirement?
+A separate guest network name on every floor.|A policy requiring guests to accept terms of use.|Approved connectivity tests showing internet access and blocked internal paths, supported by rule review.|Confirmation that internal laptops have current endpoint protection.
+C|The tests check both permitted and prohibited outcomes. Rule review helps explain coverage. Different network names can still lead to connected networks.
+
+5|Encryption, signatures and certificates|Asset security and control
+Choose the property the business needs. Confidentiality, integrity, origin and recoverability are separate requirements. One mechanism rarely supplies every property.
+Mechanism|Purpose and audit implication
+Symmetric encryption|Uses shared secret key material for encryption and decryption. Efficient for bulk data. Review distribution, separation of duties, storage, rotation and access to recovery copies.
+Public key encryption|For confidentiality, use the recipient’s public key in an appropriate encryption scheme. The recipient uses the corresponding private key to decrypt. Hybrid systems use symmetric keys for bulk data.
+Hash and MAC|A hash is a digest. Comparison needs a trusted reference. A message authentication code (MAC) uses a shared secret to authenticate data. Holders of the same secret cannot uniquely attribute which holder created it.
+Digital signature|The signer uses a private signing key. A verifier uses the corresponding public key. Signatures support integrity and origin, with attribution dependent on identity validation and private key control.
+PKI and trust|Public key infrastructure binds identities to public keys through certificates. Validate the trust chain, intended identity, validity period, permitted use and applicable revocation status.
+Key lifecycle|Check inventory, ownership, approved generation, protected storage, restricted use, renewal, revocation and destruction. Test recovery of needed decryption keys separately from restoring encrypted data.
+A readable, authentic document|A supplier wants anyone to read a public price list and verify its origin. A digital signature with a trusted verification key suits the objective. Encrypting the list would restrict readership without proving the publisher’s identity.
+A firm restores its encrypted archives successfully but cannot read them after a platform retirement. Which evidence would have BEST demonstrated recoverability before retirement?
+A vendor statement that storage encryption was enabled.|A successful sample restore and decryption using the retained recovery process.|A current inventory of public web certificates.|A report showing that archive file sizes matched.
+B|The business needs readable records throughout retention. Only an end-to-end recovery exercise demonstrates access to the required decryption material after the old platform is removed.
+
+5|Cloud, virtualisation and data loss|Asset security and control
+For each service, write down who configures access, who protects the platform, who keeps logs and who can recover data. Test the gaps between those responsibilities.
+Area|Control and evidence
+Service model|In infrastructure as a service, the customer typically secures guest operating systems. A platform service shifts more runtime duties to the provider. In software as a service, customer identity, data and sharing decisions remain critical.
+Virtualisation|Review hypervisor administration, management-plane isolation, guest separation and template currency. Snapshots and machine images can contain secrets and production data. Apply access and retention controls to them.
+Configuration|Compare live storage permissions, external sharing, service identities and network settings with approved baselines. Inspect exception handling and changes made outside managed deployment paths.
+Data loss prevention|DLP controls can monitor or restrict data at rest, in motion or in use. Match the rule to classification and channel. Confirm whether the action is log, warn, quarantine or block.
+Coverage and tuning|Use approved synthetic data to check intended actions across managed devices, email and cloud channels. Measure missed violations and excessive alerts. Review overrides, exclusions and investigation outcomes.
+Data location and exit|Check production, backup and support locations against obligations. Verify deletion evidence, export formats, retention and the customer’s ability to retrieve information if the contract ends.
+A policy in monitoring mode|A policy says uploads of restricted files must be blocked. The console shows 500 matches and 500 alerts. Inspect disposition and destination records. A successful detection can coexist with a successful transfer.
+A customer needs assurance that payroll files cannot be shared publicly through its SaaS tenant. Which procedure is MOST relevant?
+Inspect sharing settings and test a synthetic payroll file.|Review the supplier’s unmodified assurance report on its hosting platform.|Examine the latest quarterly review of all named payroll user accounts.|Confirm that transferring a payroll file to an external email triggers an alert.
+A|Tenant settings and a controlled test address public sharing directly. A review of named users may miss anonymous links. Email alerting may neither cover the channel nor block the action.
+
+5|Threats, security testing and monitoring|Security event management
+Distinguish a weakness, an event and an incident. A weakness creates exposure. An event is an observation. An incident meets the organisation’s criteria for response.
+Signal or test|What the result can tell you
+Social engineering|Phishing exploits trust. Business email compromise may involve a real mailbox. Independently verify payment-detail changes through a known channel. Measure reporting speed and behaviour alongside training completion.
+Common attack patterns|Injection occurs when untrusted input changes an instruction. Parameterised database queries separate values from commands. Denial of service targets availability. Ransomware can affect both access and confidentiality.
+Security assessment|A vulnerability scan identifies potential weaknesses. An authorised penetration test evaluates impact within agreed boundaries. A configuration review compares settings with a baseline. Each has scope and timing limits.
+Test governance|Check written authority, scope, data handling, safety constraints, escalation and retest evidence. A finding list documents observations. Verified remediation gives stronger assurance of reduced exposure.
+Monitoring|A security information and event management (SIEM) platform correlates records. Verify source coverage, timestamps, parsing, retention, protected access and alert routing. Check that missing feeds trigger action.
+Detection errors|A false positive flags benign activity. A false negative misses a real event. Compare alert outcomes with known test events and confirmed incidents. Fewer alerts alone can mean weaker detection.
+What happened to the alerts?|Privileged access alerts fall to zero after an upgrade. Before crediting the new controls, confirm source events exist, reach the collector, parse correctly and trigger the intended rule and response queue.
+A team wants to prove that a defined high-risk sign-in reaches an analyst for review. What is the STRONGEST evidence?
+A source log records an approved simulation of the sign-in.|The SIEM has indexed the event with all required fields.|A matching alert appears in the security team’s shared queue.|The test event links to a case with analyst review notes.
+D|A queued alert shows delivery to a system. A linked case with analyst notes also demonstrates human review. Source and indexing records only support earlier stages.
+
+5|Incident response and digital evidence|Security event management
+Identify whose decision the question describes. Responders manage the incident. An auditor evaluates readiness and evidence, and promptly reports urgent discoveries through authorised channels.
+Decision|What a defensible response looks like
+Prepare|Define severity criteria, roles, deputies, secure communications, evidence procedures and notification responsibilities. Exercise decisions involving business owners, legal advisers and service providers.
+Detect and assess|Validate the signal, assess affected services and potential impact, establish a timeline and activate the response plan as warranted. Do not wait for complete certainty before urgent escalation.
+Contain and preserve|Limit harm using authorised actions. Balance immediate safety and service risks with the need to preserve volatile evidence. Record the reason, time and effect of interventions.
+Collect and transfer|Use trained personnel and approved methods. Record evidence ID, source, collector, timestamps, time zone, custody transfers and secure storage. Verify integrity with recorded digests where appropriate.
+Eradicate and recover|Address the cause, restore a trusted state, validate data and business functions, obtain return-to-service authority and watch for recurrence. Preserve relevant evidence before destructive actions where feasible.
+Learn and notify|Follow applicable notification requirements with the designated decision-makers. Document lessons, assign improvements, update playbooks and verify that the changes work in a later exercise.
+Integrity and custody answer different questions|A matching digest supports that the bytes have stayed the same since the reference was recorded. The custody record identifies who handled the evidence, when and why. Both matter when an investigation is challenged.
+During review of a forensic image, the auditor finds matching acquisition and review digests but no records of two transfers. Which conclusion is BEST supported?
+The undocumented transfers establish that the image was altered.|The matching digests compensate for the missing transfer records.|The bytes match the reference, but custody remains unverified.|The acquisition time can be established from the latest verification record.
+C|Matching digests support consistency of the image. They cannot reconstruct missing handovers or prove the acquisition time. Report the custody gap without claiming alteration.

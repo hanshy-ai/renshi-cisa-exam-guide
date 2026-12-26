@@ -1,0 +1,52 @@
+{
+  "total": 1136,
+  "legacy": 1046,
+  "advanced": 60,
+  "fresh": 30,
+  "structural_pass": 1136,
+  "flags": {
+    "TEMPLATE_FAMILY": 930,
+    "OBJECTIVE_PROMPT_NO_FULL_CASE": 271,
+    "ABSOLUTE_TERM_REVIEW": 74,
+    "CORRECT_LONGEST_BY_5_PLUS_WORDS": 12,
+    "BRIEF_RATIONALE_REVIEW": 77,
+    "SHORT_STEM_REVIEW": 9
+  },
+  "legacy_template": 930,
+  "legacy_original": 116,
+  "fresh_weight": {
+    "4": 8,
+    "2": 5,
+    "1": 5,
+    "3": 4,
+    "5": 8
+  },
+  "groups": {
+    "Study drill": 240,
+    "Domain checkpoint": 300,
+    "Diagnostic": 30,
+    "Mock 1": 150,
+    "Mock 2": 150,
+    "Mock 3": 150,
+    "Core guide": 26,
+    "Topic mastery": 60,
+    "Fresh assessment": 30
+  },
+  "levels": {
+    "1": 120,
+    "2": 269,
+    "3": 699,
+    "4": 48
+  },
+  "domains": {
+    "1": 196,
+    "2": 205,
+    "3": 145,
+    "4": 300,
+    "5": 290
+  },
+  "cases": 10,
+  "cards": 60,
+  "external_verified": "Source pages and published sample style reviewed; no exam items copied; no independent calibration",
+  "independent_review": "not completed"
+}

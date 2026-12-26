@@ -1,0 +1,64 @@
+ABAC|Attribute-based access control. Permission decisions use attributes such as role, location or device.
+ACID|Atomicity, consistency, isolation, durability. Core transaction properties.
+ALE / ARO / SLE|Annualised loss expectancy / annualised rate of occurrence / single loss expectancy. ALE = SLE × ARO.
+API|Application programming interface. Defined way programs request services or exchange data.
+Audit risk|Risk of an inappropriate audit conclusion; conceptually includes inherent, control and detection risk.
+BCP / DRP|Business continuity plan keeps essential work going; disaster recovery plan restores IT and data.
+BIA|Business impact analysis. Establishes impacts over time and critical recovery needs.
+BYOD|Bring your own device. Personal devices authorised to access work services.
+CA / RA / PKI|Certificate authority / registration authority / public key infrastructure. Issue, validate and manage certificate trust.
+CAATs|Computer-assisted audit techniques. Use of technology to gather, process or test audit evidence.
+CAB|Change advisory board. Reviews significant changes according to delegated authority and risk.
+CIA|Confidentiality, integrity, availability. Core information-security objectives.
+CI/CD|Continuous integration and continuous delivery/deployment. Automated integration, tests and release processes.
+CMDB / CI|Configuration management database / configuration item. Tracked components and their relationships.
+COBIT|ISACA framework for enterprise information and technology governance and management.
+Control risk|Risk that controls do not prevent or detect and correct a material problem in time.
+CRL / OCSP|Certificate revocation list / online certificate status protocol. Mechanisms to check revocation status.
+DAC / MAC / RBAC|Discretionary / mandatory / role-based access control. Different ways to decide access.
+DBA / DBMS|Database administrator / database management system. Person or software administering data storage and transactions.
+DLP|Data loss prevention. Rules and tools detecting or restricting inappropriate data disclosure.
+DMZ|Demilitarised zone. Restricted network segment for exposed services.
+DNS / DHCP|Domain Name System resolves names; Dynamic Host Configuration Protocol assigns network settings.
+Detection risk|Risk audit procedures fail to detect a material problem.
+EA|Enterprise architecture. Connects process, information, applications and technology to strategy.
+EDR|Endpoint detection and response. Endpoint telemetry, detection and containment support.
+ERM|Enterprise risk management. Coordinated identification, assessment, treatment and monitoring across the enterprise.
+EUC|End-user computing. User-created or maintained spreadsheets, databases and other applications supporting work.
+HMAC / MAC|Hash-based message authentication code / message authentication code. Keyed integrity and authentication mechanism (distinct from mandatory access control).
+HSM|Hardware security module. Protected key generation, storage and cryptographic operations.
+IaaS / PaaS / SaaS|Infrastructure / platform / software as a service. Cloud models with different duty boundaries.
+IAM / PAM|Identity and access management / privileged access management. Govern identities and privileged access.
+IDS / IPS|Intrusion detection system / intrusion prevention system. Detect versus potentially block suspected attacks.
+Inherent risk|Exposure before considering controls or treatments.
+ITAF|ISACA IT Audit Framework. Standards and guidance for audit and assurance work.
+ITIL / ITSM|ITIL service-management guidance / IT service management (ITSM).
+KPI / KRI|Key performance indicator / key risk indicator. Measure delivery versus exposure.
+LAN / WAN / VLAN|Local area network / wide area network / virtual local area network.
+MAC address|Media access control address used at data-link level. Distinct from MAC access model and message authentication code.
+MDM / UEM|Mobile device management / unified endpoint management. Manage and enforce device policies.
+MFA / SSO|Multifactor authentication / single sign-on. Different concepts; SSO may use MFA.
+MTBF / MTTR|Mean time between failures / mean time to repair or restore, according to the measurement definition.
+MTD / MTPD|Maximum tolerable downtime / maximum tolerable period of disruption. Business interruption limit.
+NAS / SAN|Network-attached storage (file) / storage area network (block, typically).
+NPV / TCO|Net present value / total cost of ownership. Economic evaluation measures.
+OS / VM|Operating system / virtual machine. OS manages hardware and software; VM provides virtual compute environment.
+OSI / TCP / UDP|Open Systems Interconnection model / Transmission Control Protocol / User Datagram Protocol.
+PAM|Privileged access management. Restrict, attribute and monitor powerful identities.
+QA / QC|Quality assurance (process) / quality control (output).
+QAE|Questions, Answers & Explanations. ISACA practice resource, not actual exam items.
+RAID|Redundant array of independent disks. Storage striping, mirroring or parity for performance or fault tolerance.
+Residual risk|Risk remaining after considering responses and controls.
+RFP|Request for proposal. Solicits vendor solutions against documented requirements.
+RPA / AI|Robotic process automation / artificial intelligence. Automated tasks and pattern-based or other intelligent systems.
+RPO / RTO|Recovery point objective (acceptable data-loss time) / recovery time objective (target elapsed restoration time).
+SAST / DAST|Static / dynamic application security testing. Analyse source or artefacts versus exercise running systems.
+SBOM|Software bill of materials. Inventory of included software components and dependencies.
+SDLC|Systems development life cycle. From requirements and design through implementation and maintenance.
+SIEM / SOAR|Security information and event management / security orchestration, automation and response.
+SLA / OLA|Service level agreement / operational level agreement. Agreed service commitments, external or internal.
+SOC|System and Organization Controls report. Also security operations centre in a different context.
+TLS / HTTPS|Transport Layer Security / HTTP over TLS. Secure transport, subject to correct trust and configuration.
+UAT|User acceptance testing. Business users verify fitness against approved requirements.
+UPS|Uninterruptible power supply. Supplies temporary power during interruption.
+VPN / WAF|Virtual private network / web application firewall. Protected tunnel versus HTTP application traffic control.
